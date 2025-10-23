@@ -47,3 +47,4 @@ where the r2 is 0.91.
 7. J.J.M. Buiting, Fully Upscaled Saturation-Height Functions for Reservoir Modeling Based on Thomeer's Method for Analyzing Capillary Pressure Measurements, SPE Paper 105139, 2007.
 8. J.J.M. Buiting, E.A. Clerke, Permeability from porosimetry measurements: Derivation
 for a tortuous and fractal tubular bundle, Journal of Petroleum Science and Engineering 108 (2013) 267–278.
+9. Raheem, O., Morales, M., Saputra, W., Torres-Verdín, C., Phillips, C., Xu, C., “Universal Data-Driven Permeability Modeling by Connecting MICP Analytics with Big Data,” SPWLA 2025.
